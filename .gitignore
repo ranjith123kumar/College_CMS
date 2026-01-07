@@ -1,0 +1,16 @@
+# Node
+node_modules/
+.env
+
+# client node_modules
+client/admin/node_modules/
+client/principal/node_modules/
+client/hod/node_modules/
+client/student/node_modules/
+
+# Build files
+client/**/build/
+client/**/dist/
+
+# Logs
+npm-debug.log*
